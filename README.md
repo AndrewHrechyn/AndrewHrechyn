@@ -12,7 +12,7 @@
 
 | Category | Focus |
 |---|---|
-| 🤖 [Robotics](#-robotics) | Сontrol, simulation |
+| 🤖 [Robotics](#-robotics) | Сontrol, simulation, RL Policies|
 | 🧠 [Machine Learning](#-machine-learning) | Classical ML, model training, pipelines |
 | 🔬 [Deep Learning](#-deep-learning) | Neural networks, architectures, research |
 | 💬 [NLP / LLM](#-nlp--llm) | Text understanding, transformers, generation |
