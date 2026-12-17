@@ -29,6 +29,7 @@
 
 | Project | Description | Stack |
 |---|---|---|
+| [h1-humanoid-rl](https://github.com/AndrewHrechyn/h1-humanoid-rl) | H1 Humanoid Locomotion with Massively Parallel RL | `Python` `Reinforcement Learning` `Isaac Sim & Newton` `Isaac Lab` `PPO` `Visualization` |
 | [Robotics](https://github.com/AndrewHrechyn/Robotics) | Math in Robotics, Theory of Control | `Math` `Python` `Visualization` |
 | [Control gamepad interface for XArm 7](https://github.com/AndrewHrechyn/Control-Ufactory-XArm-7-with-Gamepad) | IN PROGRESS | `Python` `XArm 7 XS13` `Joystick` |
 | [Simple SLAM](https://github.com/AndrewHrechyn/Simple-SLAM) | Coded a simple SLAM system in 2D with visualization | `SLAM` `Python` `Visualization` |
