@@ -4,6 +4,8 @@
 
 ### Engineer at the intersection of robots, algorithms, and intelligence.
 
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/Hre4ka)
+
 </div>
 
 ---
