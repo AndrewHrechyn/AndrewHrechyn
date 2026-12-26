@@ -4,7 +4,7 @@
 
 ### Engineer at the intersection of robots, algorithms, and intelligence.
 
-My HuggingFace: [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/Hre4ka)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Hre4ka-FFD21E?style=for-the-badge&logo=huggingface)](https://huggingface.co/Hre4ka)
 
 </div>
 
